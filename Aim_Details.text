@@ -1,4 +1,4 @@
-PRACTICAL 1 — AIM AND DETAILS
+PRACTICAL 2 — AIM AND DETAILS
 
 Course: Introduction to Web Technologies (26CSE0106)
 Student: Aastha
@@ -8,10 +8,10 @@ Semester: 1st
 Institution: Chitkara University, Punjab
 
 AIM
-Explain Client–Server Architecture and observe HTTP Requests and Responses using Browser Developer Tools
+Create a basic HTML5 webpage for a personal profile demonstrating the HTML5 document structure, headings, paragraphs, text formatting, comments, and hyperlinks.
 
 RELEVANT DETAILS
-This practical is based on the aim stated above. The complete practical program is available in both Practical_1.html and Practical_1.txt. The HTML file can be opened in a web browser to view the webpage or demonstrate the experiment.
+This practical is based on the aim stated above. The complete practical program is available in both Practical_2.html and Practical_2.txt. The HTML file can be opened in a web browser to view the webpage or demonstrate the experiment.
 
 RESULT
 The practical program has been prepared according to the stated aim and the corresponding experiment in the supplied practical file.
