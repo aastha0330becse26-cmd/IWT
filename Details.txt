@@ -1,9 +1,0 @@
-Practical 1
-Aim:
-Explain Client–Server Architecture and observe HTTP Requests and Responses using Browser Developer Tools
-
-Relevant Details:
-Subject: Introduction to Web Technologies (IWT)
-File: Practical_1.html
-
-Concept: Client–Server Architecture, HTTP requests and responses, and observation through Browser Developer Tools.
