@@ -1,0 +1,24 @@
+PRACTICAL 1 — AIM AND DETAILS
+Course: Introduction to Web Technologies (26CSE0106)
+Student: Aastha
+Roll Number: 2610990330
+Programme: BE (CSE), Semester 1
+Institution: Chitkara University, Punjab
+
+AIM
+Explain Client–Server Architecture and observe HTTP Requests and Responses using Browser Developer Tools
+
+RELEVANT DETAILS
+Study the roles of client, server, network and HTTP. Follow the request/response cycle and inspect a website's Network tab in browser Developer Tools. Record the request URL, method, status code, request headers, response headers and response data.
+
+PROCEDURE
+1. Open a browser and visit a website.
+2. Open Developer Tools and select the Network tab.
+3. Refresh the webpage.
+4. Select a request and inspect its URL, method, status, headers and response.
+
+EXPECTED OBSERVATION
+A typical page request may use GET over HTTPS and return status 200 OK. Values vary by website and request.
+
+RESULT
+Client–Server Architecture and HTTP communication are understood through the browser Network panel.
